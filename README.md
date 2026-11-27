@@ -4,7 +4,7 @@ Small Flask web app set up with pytest, GitHub Actions CI, Docker packaging, loc
 
 ## Local Setup
 
-Requires Python 3.9+.
+Requires Python 3.11+.
 
 ```bash
 python -m venv venv
@@ -26,7 +26,7 @@ The app runs on `http://localhost:5000` by default, or uses the `PORT` environme
 2. Link this repo and push `main`:
 
 ```bash
-git remote add origin https://github.com/<YOUR-GITHUB-USERNAME>/devops-practical.git
+git remote add origin https://github.com/PGBSavindya/devops-practical.git
 git push -u origin main
 ```
 
